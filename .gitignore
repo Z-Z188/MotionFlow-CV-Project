@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.so
+*.o
+*.dylib
+*.log
+.env
+.venv/
+.pytest_cache/
+build/
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+*.mp4
